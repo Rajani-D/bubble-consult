@@ -66,6 +66,7 @@ body {
     border: none;
     outline: none;
     font-size: 12px;
+    background-color: white;
 }
 
 .btn {
@@ -121,18 +122,6 @@ body {
         text-align: center;
     }
 
-    .menu select{
-        background: transparent;
-        border: none;
-        outline: none;
-        color: #000;
-        font-size: 12px;
-        cursor: pointer;
-        appearance: none;
-        -webkit-appearance: none;
-        -moz-appearance: none;
-    }
-    
     .btn{
         padding: 10px 18px; 
     }
