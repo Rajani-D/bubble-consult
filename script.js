@@ -38,10 +38,10 @@ function validate() {
         return false;
     }
 
-    if (!/^[6-9][0-9]{9}$/.test(phone)) {
+    /*if (!/^[6-9][0-9]{9}$/.test(phone)) {
         alert("Enter a valid 10-digit phone number.");
         return false;
-    }
+    }*/
 
     // Email validation
     if (email === "") {
